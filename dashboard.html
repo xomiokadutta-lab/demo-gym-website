@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SQUAT | Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="top-nav">
+    <h2>SQUAT Dashboard</h2>
+    <button onclick="logout()">Logout</button>
+  </nav>
+
+  <div class="dashboard">
+    <h3 id="welcomeText"></h3>
+
+    <div class="card">
+      <h4>Membership Status</h4>
+      <p>Active – Gold Plan</p>
+    </div>
+
+    <div class="card">
+      <h4>Today’s Classes</h4>
+      <ul>
+        <li>HIIT – 6:00 AM</li>
+        <li>CrossFit – 7:30 AM</li>
+        <li>Yoga – 6:00 PM</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h4>Trainer Assigned</h4>
+      <p>Rahul Verma</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
